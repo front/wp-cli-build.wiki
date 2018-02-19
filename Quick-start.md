@@ -1,0 +1,1 @@
+_Take over FTP WP project and make it git ready with one command._
