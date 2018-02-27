@@ -1,3 +1,5 @@
+## Generate build.yml
+
 Running `wp build-generate` will list all active plugins and active theme with their current version in the build.yml file that looks like this:
 
 ```sh
@@ -63,3 +65,21 @@ plugins:
 ```
 
 This example don't contain any theme, because we use custom build theme.
+
+## Create crom job on the server
+
+On the server create a shell script that runs `wp build` command. Our instance looks like:
+
+```sh
+cd /path/to/website/root/directory(public_html)
+/usr/local/bin/wp build
+```
+
+Don’t forget to give the shell script correct permission. In this case, 755.
+
+Then create cron job:
+`crontab -e`
+
+Then create cron job as your need and how aften you want to run it:
+`0 1 * * * /path/to/shell/script/update.sh 1&>/dev/null`
+In above example, it will run every night at one o'clock.
