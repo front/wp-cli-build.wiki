@@ -1,4 +1,4 @@
-Running `wp build-generate` will list all active plugins and active theme with their current version and build.yml file looks like this:
+Running `wp build-generate` will list all active plugins and active theme with their current version in the build.yml file that looks like this:
 
 ```sh
 core:
