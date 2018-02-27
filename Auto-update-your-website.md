@@ -78,8 +78,9 @@ cd /path/to/website/root/directory(public_html)
 Don’t forget to give the shell script correct permission. In this case, 755.
 
 Then create cron job:
+
 `crontab -e`
 
 Then create cron job as your need and how aften you want to run it:
-`0 1 * * * /path/to/shell/script/update.sh 1&>/dev/null`
+```0 1 * * * /path/to/shell/script/update.sh 1&>/dev/null```
 In above example, it will run every night at one o'clock.
