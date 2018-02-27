@@ -33,7 +33,7 @@ Following is a copy of one of our production websites:
 ```sh
 core:
     download:
-        version: 4.9.2
+        version: 4.9.4
         locale: nb_NO
 plugins:
     adblock-notify-by-bweb:
