@@ -20,7 +20,7 @@ themes:
 ```
 
 
-Here you can specify which plugin or theme to auto update or which one has breaking changes potential, so stick to fixed version.
+Here you can specify which plugin or theme to auto update or which one that has breaking changes potential, should remain on a fixed version.
 
 You have these choices:
 
