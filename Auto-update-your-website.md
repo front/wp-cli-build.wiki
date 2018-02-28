@@ -83,4 +83,4 @@ And create cron job as your need and how aften you want to run it:
 ```sh
 0 1 * * * /path/to/shell/script/update.sh 1&>/dev/null
 ```
-In above example, it will run every night at one o'clock.
+This example, will run every night at one o'clock.
